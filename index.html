@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MobileBazar | আপনার পছন্দের স্মার্টফোন</title>
+<style>
+:root{--navy:#10243a;--blue:#176b87;--teal:#18a999;--bg:#f4f7fa;--ink:#182536;--muted:#687789;--line:#e3eaf0;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--navy);color:white;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;z-index:5}
+.logo{font-size:24px;font-weight:850;letter-spacing:-.5px}.logo span{color:#5de0cf}
+nav{display:flex;gap:18px;align-items:center}nav a{color:#e8f3f8;text-decoration:none;font-size:14px}
+button,.btn{border:0;border-radius:10px;padding:11px 16px;background:var(--teal);color:#062d31;font-weight:750;cursor:pointer}
+button.secondary{background:#e7f2f5;color:var(--navy)}button.dark{background:var(--navy);color:white}
+select,input,textarea{font:inherit;border:1px solid #d6e0e8;border-radius:9px;padding:11px;width:100%;background:white;color:var(--ink)}
+.container{max-width:1120px;margin:auto;padding:26px 20px}
+.hero{background:linear-gradient(120deg,#10243a,#176b87);color:white;border-radius:22px;padding:38px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center;overflow:hidden}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin:8px 0 12px}.hero p{color:#d7eaf0;max-width:540px}
+.pill{display:inline-block;background:#d8fff6;color:#07564c;padding:6px 10px;border-radius:99px;font-size:12px;font-weight:800}
+.hero-visual{font-size:100px;text-align:center;filter:drop-shadow(0 16px 18px #0019)}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.stat{background:#ffffff17;border:1px solid #ffffff25;padding:10px 14px;border-radius:12px;font-size:13px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:30px 0 16px}.section-head h2{margin:0;font-size:24px}.muted{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:17px;padding:16px;box-shadow:0 5px 20px #193b5510}
+.phone{height:150px;background:linear-gradient(145deg,#edf4f8,#dce9ef);border-radius:13px;display:grid;place-items:center;font-size:70px;margin-bottom:13px}
+.card h3{margin:7px 0}.price{font-size:21px;font-weight:850;color:#087d72}.old{text-decoration:line-through;color:#82909c;font-size:13px;margin-left:7px}.tag{font-size:11px;background:#fff0e8;color:#b34d20;padding:5px 8px;border-radius:20px;font-weight:800}
+.card-actions{display:flex;gap:8px;margin-top:13px}.card-actions button{flex:1}
+.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:24px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{margin:12px 0}.field label{font-size:13px;font-weight:700;display:block;margin-bottom:6px}
+.notice{background:#fff8e8;border:1px solid #f4dfaa;color:#71531a;padding:12px;border-radius:10px;font-size:13px;line-height:1.5}
+.result{background:#e9fbf7;padding:16px;border-radius:13px;margin-top:12px}.result strong{font-size:25px;color:#087d72}
+.hidden{display:none!important}.adminbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);white-space:nowrap}
+footer{background:var(--navy);color:#dce8ef;padding:25px 5%;margin-top:35px;font-size:13px}
+@media(max-width:760px){nav a{display:none}.hero{grid-template-columns:1fr;padding:25px}.hero-visual{font-size:70px}.grid{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.container{padding:18px 14px}.logo{font-size:20px}}
+</style>
+</head>
+<body>
+<header><div class="logo">Mobile<span>Bazar</span></div><nav><a href="#phones" data-bn="মোবাইল" data-en="Phones">মোবাইল</a><a href="#installment" data-bn="কিস্তি" data-en="Installments">কিস্তি</a><a href="#apply" data-bn="আবেদন" data-en="Apply">আবেদন</a><button class="secondary" id="langBtn">English</button><button class="dark" id="adminOpen" data-bn="অ্যাডমিন" data-en="Admin">অ্যাডমিন</button></nav></header>
+<main class="container">
+<section class="hero"><div><span class="pill" data-bn="সহজ কিস্তি সুবিধা" data-en="Easy installment option">সহজ কিস্তি সুবিধা</span><h1 data-bn="আপনার পছন্দের স্মার্টফোন, সহজ কিস্তিতে!" data-en="Your favourite smartphone, made affordable!">আপনার পছন্দের স্মার্টফোন, সহজ কিস্তিতে!</h1><p data-bn="নতুন ও ব্যবহৃত স্মার্টফোন বেছে নিন। অর্ডারের সময় ১০% অগ্রিম, বাকি টাকা ৬ মাসে পরিশোধের আবেদন করুন।" data-en="Shop new and pre-owned smartphones. Pay 10% upfront and apply to pay the remaining balance over 6 months.">নতুন ও ব্যবহৃত স্মার্টফোন বেছে নিন। অর্ডারের সময় ১০% অগ্রিম, বাকি টাকা ৬ মাসে পরিশোধের আবেদন করুন।</p><div class="stats"><div class="stat">১০% অগ্রিম / 10% upfront</div><div class="stat">৬ মাস / 6 months</div><div class="stat">বিকাশ • নগদ / bKash • Nagad</div></div></div><div class="hero-visual">📱</div></section>
+<div class="section-head" id="phones"><div><h2 data-bn="জনপ্রিয় মোবাইল" data-en="Featured phones">জনপ্রিয় মোবাইল</h2><div class="muted" data-bn="ছাড়সহ আপডেটেড কাল্পনিক নমুনা পণ্য" data-en="Sample products with discount display">ছাড়সহ আপডেটেড কাল্পনিক নমুনা পণ্য</div></div><span class="pill" data-bn="নতুন ও ব্যবহৃত" data-en="New & pre-owned">নতুন ও ব্যবহৃত</span></div>
+<div class="grid" id="products"></div>
+<section class="panel" id="installment"><div class="section-head" style="margin-top:0"><div><h2 data-bn="কিস্তির হিসাব" data-en="Installment calculator">কিস্তির হিসাব</h2><div class="muted" data-bn="ছাড়ের পরের দাম ধরে হিসাব" data-en="Calculated from discounted price">ছাড়ের পরের দাম ধরে হিসাব</div></div></div><div class="cols"><div><div class="field"><label data-bn="মোবাইল নির্বাচন" data-en="Choose phone">মোবাইল নির্বাচন</label><select id="calcPhone"></select></div></div><div class="result"><div data-bn="অগ্রিম (১০%)" data-en="Upfront (10%)">অগ্রিম (১০%)</div><strong id="upfront">৳0</strong><div class="muted" id="monthlyLabel">মাসিক কিস্তি (৬ মাস): ৳0</div></div></div><div class="notice" style="margin-top:14px" data-bn="কিস্তি অনুমোদন সাপেক্ষে। কিস্তির শর্ত, যোগ্যতা ও সম্ভাব্য অতিরিক্ত চার্জ আবেদন অনুমোদনের আগে লিখিতভাবে জানাতে হবে।" data-en="Installments are subject to approval. Eligibility, terms and any applicable fees must be disclosed in writing before approval.">কিস্তি অনুমোদন সাপেক্ষে। কিস্তির শর্ত, যোগ্যতা ও সম্ভাব্য অতিরিক্ত চার্জ আবেদন অনুমোদনের আগে লিখিতভাবে জানাতে হবে।</div></section>
+<section class="panel" id="apply"><h2 data-bn="কিস্তির জন্য আবেদন" data-en="Apply for installments">কিস্তির জন্য আবেদন</h2><p class="muted" data-bn="আবেদন জমা হলে অ্যাডমিন যাচাই করে সিদ্ধান্ত নেবেন।" data-en="The admin will review each application and make a decision.">আবেদন জমা হলে অ্যাডমিন যাচাই করে সিদ্ধান্ত নেবেন।</p>
+<div class="notice">ডেমো সতর্কতা: এটি শুধু ডিজাইন প্রোটোটাইপ। এখানে আসল NID, ফোন নম্বর, ঠিকানা বা আয় জমা দেবেন না। নিরাপদ সার্ভার, এনক্রিপশন ও গোপনীয়তা নীতি যুক্ত না হওয়া পর্যন্ত বাস্তব গ্রাহকের তথ্য সংগ্রহ করা যাবে না।</div>
+<form id="application"><div class="cols"><div class="field"><label data-bn="পূর্ণ নাম" data-en="Full name">পূর্ণ নাম</label><input required placeholder="নাম / Full name"></div><div class="field"><label data-bn="মোবাইল নম্বর" data-en="Mobile number">মোবাইল নম্বর</label><input required placeholder="01XXXXXXXXX" inputmode="tel"></div><div class="field"><label data-bn="NID নম্বর" data-en="NID number">NID নম্বর</label><input required placeholder="ডেমোতে আসল NID দেবেন না"></div><div class="field"><label data-bn="মাসিক আয় (৳)" data-en="Monthly income (BDT)">মাসিক আয় (৳)</label><input required type="number" min="0" placeholder="যেমন ২৫০০০"></div></div><div class="field"><label data-bn="সম্পূর্ণ ঠিকানা" data-en="Full address">সম্পূর্ণ ঠিকানা</label><textarea required rows="2" placeholder="গ্রাম, ইউনিয়ন, উপজেলা, জেলা"></textarea></div><button type="submit" data-bn="ডেমো আবেদন জমা দিন" data-en="Submit demo application">ডেমো আবেদন জমা দিন</button><span id="formMsg" class="muted" style="margin-left:10px"></span></form></section>
+<section class="panel hidden" id="admin"><div class="section-head" style="margin-top:0"><div><h2>Admin Dashboard</h2><div class="muted">প্রোটোটাইপ ড্যাশবোর্ড — বাস্তব নিরাপত্তা নয়</div></div><button class="secondary" id="adminClose">বন্ধ করুন</button></div><div class="notice">এই ডেমোতে কোনো আসল গ্রাহক তথ্য সংরক্ষণ হয় না। প্রোডাকশনে সার্ভার-সাইড লগইন, শক্তিশালী পাসওয়ার্ড হ্যাশিং, ভূমিকা-ভিত্তিক প্রবেশাধিকার ও অডিট লগ প্রয়োজন।</div><h3>Product discount editor</h3><div class="cols"><div class="field"><label>Product</label><select id="adminProduct"></select></div><div class="field"><label>Discount (%)</label><input id="adminDiscount" type="number" min="0" max="100" value="10"></div></div><button id="saveDiscount">ছাড় আপডেট করুন / Update discount</button><div class="tablewrap" style="margin-top:18px"><table><thead><tr><th>Product</th><th>Original</th><th>Discount</th><th>Sale price</th></tr></thead><tbody id="adminRows"></tbody></table></div></section>
+</main><footer><b>MobileBazar</b><p data-bn="আপনার পছন্দের স্মার্টফোন, সহজ কিস্তিতে।" data-en="Your favourite smartphone, made affordable.">আপনার পছন্দের স্মার্টফোন, সহজ কিস্তিতে।</p><span>© MobileBazar — Demo prototype</span></footer>
+<script>
+const items=[
+{id:1,name:"Samsung Galaxy A Series",type:"নতুন",price:30000,discount:10,icon:"📱"},
+{id:2,name:"iPhone 13",type:"ব্যবহৃত",price:52000,discount:5,icon:"📲"},
+{id:3,name:"Xiaomi Redmi Note",type:"নতুন",price:22000,discount:0,icon:"📱"}
+];let lang="bn";
+const money=n=>"৳"+Math.round(n).toLocaleString("en-US");
+const sale=p=>p.price*(1-p.discount/100);
+function render(){document.getElementById("products").innerHTML=items.map(p=>`<article class="card"><div class="phone">${p.icon}</div><span class="tag">${p.type}</span><h3>${p.name}</h3><div><span class="price">${money(sale(p))}</span>${p.discount?`<span class="old">${money(p.price)}</span> <span class="tag">${p.discount}% OFF</span>`:""}</div><div class="muted" style="margin-top:7px">10% upfront · 6 monthly instalments</div><div class="card-actions"><button onclick="choose(${p.id})">${lang==="bn"?"কিস্তির হিসাব":"Calculate"}</button><button class="secondary" onclick="document.querySelector('#apply').scrollIntoView({behavior:'smooth'})">${lang==="bn"?"আবেদন":"Apply"}</button></div></article>`).join("");
+const opts=items.map(p=>`<option value="${p.id}">${p.name}</option>`).join("");document.getElementById("calcPhone").innerHTML=opts;document.getElementById("adminProduct").innerHTML=opts;renderCalc();renderAdmin();}
+function renderCalc(){let p=items.find(x=>x.id==document.getElementById("calcPhone").value)||items[0],v=sale(p);document.getElementById("upfront").textContent=money(v*.1);document.getElementById("monthlyLabel").textContent=(lang==="bn"?"মাসিক কিস্তি (৬ মাস): ":"Monthly for 6 months: ")+money(v*.9/6);}
+function renderAdmin(){document.getElementById("adminRows").innerHTML=items.map(p=>`<tr><td>${p.name}</td><td>${money(p.price)}</td><td>${p.discount}%</td><td>${money(sale(p))}</td></tr>`).join("");}
+function choose(id){document.getElementById("calcPhone").value=id;renderCalc();document.getElementById("installment").scrollIntoView({behavior:"smooth"});}
+document.getElementById("calcPhone").addEventListener("change",renderCalc);
+document.getElementById("adminOpen").onclick=()=>{document.getElementById("admin").classList.remove("hidden");document.getElementById("admin").scrollIntoView({behavior:"smooth"});};
+document.getElementById("adminClose").onclick=()=>document.getElementById("admin").classList.add("hidden");
+document.getElementById("saveDiscount").onclick=()=>{let p=items.find(x=>x.id==document.getElementById("adminProduct").value);p.discount=Math.max(0,Math.min(100,Number(document.getElementById("adminDiscount").value)||0));render();};
+document.getElementById("application").onsubmit=e=>{e.preventDefault();document.getElementById("formMsg").textContent=lang==="bn"?"ডেমো সফল: কোনো তথ্য সার্ভারে পাঠানো হয়নি।":"Demo submitted: no data was sent or stored.";e.target.reset();};
+document.getElementById("langBtn").onclick=()=>{lang=lang==="bn"?"en":"bn";document.documentElement.lang=lang;document.querySelectorAll("[data-bn]").forEach(el=>el.textContent=el.dataset[lang]);document.getElementById("langBtn").textContent=lang==="bn"?"English":"বাংলা";renderCalc();render();};
+render();
+</script></body></html>
